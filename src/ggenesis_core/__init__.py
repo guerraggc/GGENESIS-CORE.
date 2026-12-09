@@ -1,4 +1,4 @@
-"""Small building blocks for the GGENESIS Core prototype."""
+"""Small building blocks for GGENESIS Core. / Componentes básicos de GGENESIS Core."""
 
 from .manifest import ManifestError, ModuleManifest
 from .registry import DuplicateModuleError, ModuleRegistry

@@ -1,4 +1,4 @@
-"""Run the GGENESIS Core command line with python -m ggenesis_core."""
+"""Run the GGENESIS Core CLI. / Ejecuta la CLI de GGENESIS Core."""
 
 from .cli import main
 

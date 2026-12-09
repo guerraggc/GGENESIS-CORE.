@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ggenesis-core"
 version = "0.1.0"
-description = "A manifest validator and in-memory registry for the GGENESIS prototype."
+description = "Bilingual English/Spanish manifest validator and in-memory registry for GGENESIS."
 readme = "README.md"
 requires-python = ">=3.11"
 classifiers = [
