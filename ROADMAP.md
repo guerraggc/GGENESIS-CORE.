@@ -1,60 +1,28 @@
-# GGENESIS - Development Roadmap
+# GGENESIS Core Roadmap
 
-## Phase 1: Foundation
+This roadmap tracks work in this repository. A checked item means the corresponding files are present; it does not imply external adoption or production readiness.
 
-- [x] Establish the GGENESIS vision.
-- [x] Create the public GitHub repository.
-- [x] Define the initial ecosystem modules.
-- [ ] Establish project documentation.
-- [ ] Define coding standards.
-- [ ] Design the initial system architecture.
+## Current prototype
 
-## Phase 2: Core Development
+- [x] Publish the repository under the MIT License.
+- [x] Document the current project scope and architecture.
+- [x] Define and validate JSON module manifests, schema version 1.
+- [x] Register, retrieve, list, and unregister manifests in process memory.
+- [x] Provide a command-line manifest validator.
+- [ ] Add automated tests and continuous integration.
+- [ ] Publish a first tagged release after the API and checks are reviewed.
 
-- [ ] Design the GGEN core architecture.
-- [ ] Develop the initial core prototype.
-- [ ] Establish module communication standards.
-- [ ] Implement configuration management.
-- [ ] Introduce logging and error handling.
-- [ ] Create automated tests.
+## Next steps
 
-## Phase 3: Module Development
+- [ ] Add tests for valid manifests, invalid fields, and registry behavior.
+- [ ] Define compatibility rules before adding a second manifest schema version.
+- [ ] Gather feedback from potential users before selecting persistent storage.
+- [ ] Specify module lifecycle and execution boundaries before implementing them.
 
-- [ ] Begin GGBOT development.
-- [ ] Begin GGMATCHS development.
-- [ ] Begin GGTactic development.
-- [ ] Begin GGMarket development.
-- [ ] Begin GGSecure development.
-- [ ] Begin GGModeler development.
-- [ ] Begin GGPredict development.
-- [ ] Begin GGNewssniper development.
-- [ ] Begin GGVault development.
+## Longer-term exploration
 
-## Phase 4: Integration
+- [ ] Evaluate whether module discovery or messaging solves a demonstrated user need.
+- [ ] Consider specialized modules only after each has a concrete use case and a separately documented implementation plan.
+- [ ] Invite external contributors after the initial behavior and contribution process are easier to verify.
 
-- [ ] Connect selected modules to GGEN.
-- [ ] Develop shared APIs.
-- [ ] Implement authentication and permissions.
-- [ ] Test module interoperability.
-- [ ] Improve performance and reliability.
-
-## Phase 5: Open Source and Community
-
-- [ ] Publish initial functional modules.
-- [ ] Improve technical documentation.
-- [ ] Establish contribution guidelines.
-- [ ] Welcome external contributors.
-- [ ] Build a developer community.
-
-## Long-Term Vision
-
-Build a scalable and interconnected
-technology ecosystem capable of combining
-artificial intelligence, automation,
-predictive analytics and specialized software.
-
----
-
-Note: This roadmap represents planned work.
-Tasks will be marked complete only after
-their implementation has been verified.
+This roadmap is provisional. It should change as the prototype receives real feedback and evidence.

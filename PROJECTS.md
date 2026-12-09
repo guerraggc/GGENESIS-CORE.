@@ -1,119 +1,30 @@
-# GGENESIS - Ecosystem Projects
+# GGENESIS Ecosystem Projects
 
-GGENESIS is an interconnected ecosystem
-of specialized technology projects.
+GGENESIS is a long-term idea for a set of independent software projects. This document records the concepts so they can be evaluated over time; it does not claim that these modules are implemented or used by other projects.
 
-Each module is designed to address a
-different technological area.
+## GGENESIS Core
 
-## 1. GGEN - Central Intelligence
+This repository is the only current implementation in the ecosystem. It contains a Python prototype for JSON module-manifest validation and an in-memory registry. See README.md for its exact current scope.
 
-Purpose:
-Develop the central coordination layer
-responsible for connecting and managing
-the ecosystem's specialized modules.
+## Future project concepts
 
-Planned capabilities:
-- Module coordination.
-- Information exchange.
-- Central configuration.
-- AI integration.
-- System monitoring.
+The following names and descriptions are proposals only. They have no implementation in this repository.
 
-## 2. GGBOT - Financial Technology
+| Concept | Possible area | Status |
+| --- | --- | --- |
+| GGEN | Coordination between modules | Concept |
+| GGBOT | Financial data analysis | Concept |
+| GGMATCHS | Sports data analysis | Concept |
+| GGTactic | Strategy and decision-support tools | Concept |
+| GGMarket | Business workflow tools | Concept |
+| GGSecure | Defensive security tooling | Concept |
+| GGModeler | Modeling and simulation | Concept |
+| GGPredict | Statistical analysis | Concept |
+| GGNewssniper | Information monitoring | Concept |
+| GGVault | Information organization | Concept |
 
-Purpose:
-Develop tools for financial market analysis
-and trading automation.
+## How concepts may become projects
 
-Planned capabilities:
-- Market data analysis.
-- Strategy evaluation.
-- Backtesting.
-- Risk management.
-- Trading automation.
+A concept should move forward only after it has a defined user problem, a small first deliverable, and a plan for safe handling of any data it needs. If implementation starts, its repository should document the actual status, supported inputs, and limitations.
 
-## 3. GGMATCHS - Sports Intelligence
-
-Purpose:
-Develop analytical tools for sports data
-and predictive modeling.
-
-Planned capabilities:
-- Statistical analysis.
-- Historical data processing.
-- Match evaluation.
-- Predictive models.
-
-## 4. GGTactic - Strategic Intelligence
-
-Purpose:
-Build tools for strategic analysis,
-decision support and tactical planning.
-
-## 5. GGMarket - Business Automation
-
-Purpose:
-Develop intelligent tools for businesses
-and commercial operations.
-
-Planned capabilities:
-- Inventory management.
-- Customer management.
-- Sales analytics.
-- Workflow automation.
-
-## 6. GGSecure - Security Technology
-
-Purpose:
-Explore software security, system monitoring
-and defensive technology solutions.
-
-## 7. GGModeler - Modeling Technology
-
-Purpose:
-Develop tools for modeling, simulation
-and software development.
-
-## 8. GGPredict - Predictive Analytics
-
-Purpose:
-Build data-driven prediction systems
-using statistical methods and AI.
-
-## 9. GGNewssniper - Information Intelligence
-
-Purpose:
-Develop automated systems for monitoring,
-organizing and analyzing relevant information.
-
-## 10. GGVault - Information Management
-
-Purpose:
-Create tools for secure information
-organization, storage and retrieval.
-
----
-
-## Ecosystem Philosophy
-
-Each project will be developed according
-to its own technical requirements while
-following shared architectural principles.
-
-The long-term goal is to create a unified
-ecosystem without sacrificing the
-independence of individual modules.
-
-## Development Status
-
-All descriptions represent project goals
-and planned capabilities.
-
-Implementation status will be documented
-as each module progresses.
-
----
-
-GGENESIS - One ecosystem. Multiple
-specialized technologies. A shared vision.
+The long-term goal is to explore whether a set of focused tools can work together through clear interfaces. That goal is not a claim of existing integrations, users, or ecosystem adoption.

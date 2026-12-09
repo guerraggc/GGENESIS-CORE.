@@ -1,74 +1,34 @@
-# Contributing to GGENESIS
+# Contributing to GGENESIS Core
 
-Thank you for your interest in GGENESIS!
+Thanks for considering a contribution. This repository is an early prototype, so focused fixes and clear proposals are especially useful.
 
-We want to build an ecosystem where developers,
-researchers and technology enthusiasts can
-collaborate on meaningful software projects.
+## Before making a change
 
-## 1. How to Contribute
+- Check the current scope in the README and architecture document.
+- Open an issue for a larger feature so its behavior can be discussed before implementation.
+- Keep changes aligned with the current manifest and in-memory registry prototype.
+- Do not add claims about completed modules, users, downloads, or integrations without evidence.
 
-You can contribute by:
+## Development setup
 
-- Reporting bugs.
-- Suggesting improvements.
-- Improving documentation.
-- Developing new features.
-- Reviewing code.
-- Proposing new technologies.
+Use Python 3.11 or newer. From the repository root:
 
-## 2. Contribution Workflow
+    python -m pip install -e .
+    ggenesis validate examples/sample-module.json
 
-1. Explore the repository.
-2. Identify an issue or improvement.
-3. Discuss major changes before implementation.
-4. Create a dedicated branch.
-5. Write clear and maintainable code.
-6. Test your changes.
-7. Submit a Pull Request.
+Automated tests and CI are not configured yet. When proposing a change, describe the checks you ran and include regression coverage when the project test setup is established.
 
-## 3. Code Quality
+## Pull requests
 
-We encourage contributors to follow these
-principles:
+A pull request should explain:
 
-- Write readable code.
-- Use meaningful names.
-- Document complex functionality.
-- Avoid unnecessary dependencies.
-- Include tests when appropriate.
-- Never expose credentials or API keys.
+1. What changed.
+2. Why the change is useful.
+3. How it was checked.
+4. Any limitations or follow-up work.
 
-## 4. Pull Requests
+Keep pull requests focused. Do not include credentials, API keys, private user data, or unrelated generated files.
 
-Every Pull Request should include:
+## Project conduct
 
-- A clear description.
-- The reason for the change.
-- Relevant implementation details.
-- Testing information.
-
-## 5. Community Principles
-
-We value:
-
-- Respectful communication.
-- Collaboration.
-- Transparency.
-- Continuous learning.
-- Technical responsibility.
-
-## 6. Current Project Status
-
-GGENESIS is an early-stage initiative.
-Some modules are still in the planning
-and architecture phase.
-
-Contributions should reflect the actual
-development status of each component.
-
-Thank you for helping us build GGENESIS!
-
----
-
-GGENESIS Development Team
+Be respectful, specific, and constructive in issues and reviews. Contributions are covered by the repository MIT License.

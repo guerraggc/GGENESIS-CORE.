@@ -1,78 +1,51 @@
-# GGENESIS - System Architecture
+# GGENESIS Core Architecture
 
-## 1. Overview
+## Scope
 
-GGENESIS is designed as a modular technology
-ecosystem that connects specialized software
-projects through a central coordination layer.
+This repository contains a small Python prototype for the first shared part of the GGENESIS ecosystem: a manifest format and a process-local registry. It is not yet a distributed system or a general-purpose AI platform.
 
-Its architecture aims to support scalability,
-maintainability, interoperability and future
-AI-powered capabilities.
+## Current components
 
-## 2. Core Concept
+- ModuleManifest validates module metadata from JSON.
+- ModuleRegistry stores validated manifests in memory and supports register, get, list, and unregister operations.
+- The ggenesis validate command-line interface validates one manifest file.
 
-The ecosystem is organized into three layers:
+The manifest is data only. The registry does not import Python paths, execute plugins, open network connections, or load secrets.
 
-### Central Intelligence
-- GGEN: Central coordination and intelligence layer.
+## Data flow
 
-### Specialized Modules
-- GGBOT: Financial market analysis and automation.
-- GGMATCHS: Sports analysis and predictions.
-- GGTactic: Strategic analysis tools.
-- GGMarket: Business and commercial automation.
-- GGSecure: Technology security solutions.
-- GGModeler: Modeling and development tools.
-- GGPredict: Predictive analytics.
-- GGNewssniper: Information monitoring.
-- GGVault: Information management and storage.
+1. A user provides a JSON manifest file.
+2. The parser checks its JSON structure and required fields.
+3. Validation checks the schema version, name, version, description, capabilities, and unknown fields.
+4. Validated metadata can be placed in an in-memory registry.
 
-### Shared Infrastructure
-- APIs and integrations.
-- Data management.
-- Authentication and permissions.
-- Logging and monitoring.
-- Testing and quality assurance.
+The registry is local to one process and is lost when that process exits.
 
-## 3. Architecture Principles
+## Manifest rules
 
-- Modular development.
-- Separation of responsibilities.
-- Reusable components.
-- Secure data handling.
-- Scalable infrastructure.
-- Documented interfaces.
-- Continuous testing.
+Schema version 1 requires name, version, and description. The optional capabilities field is a list of unique identifiers.
 
-## 4. Communication Model
+- Names use lowercase kebab case, such as sample-analyzer.
+- Versions use three numeric components, such as 0.1.0.
+- Descriptions are non-empty and limited to 280 characters.
+- Capability identifiers are non-empty, unique, and limited to 64 characters.
+- Unknown fields and unsupported schema versions are rejected.
 
-The planned communication model will allow
-specialized modules to exchange information
-through defined interfaces and APIs.
+## Source layout
 
-GGEN will progressively coordinate these
-interactions as the ecosystem develops.
+- src/ggenesis_core/manifest.py defines parsing and validation.
+- src/ggenesis_core/registry.py defines the in-memory registry.
+- src/ggenesis_core/cli.py defines the command-line interface.
+- examples/sample-module.json shows a valid manifest.
 
-## 5. Development Status
+## Not implemented
 
-GGENESIS is currently in its architecture
-and initial development planning stage.
+The following items remain future work:
 
-The components described here represent
-the intended architecture and are not claims
-of completed implementations.
+- Persistent storage or repository-wide module discovery.
+- Module execution, process isolation, or lifecycle management.
+- Network APIs, inter-module messaging, authentication, or permissions.
+- AI provider integrations, data pipelines, or the specialized modules described in PROJECTS.md.
+- Automated tests and continuous integration.
 
-## 6. Future Goals
-
-- Establish the GGEN core.
-- Define module interfaces.
-- Develop shared infrastructure.
-- Implement secure communication.
-- Introduce automated testing.
-- Enable independent module deployment.
-
----
-
-GGENESIS - Building an interconnected
-technological ecosystem.
+Future work should be added only after its behavior and security boundaries are specified.

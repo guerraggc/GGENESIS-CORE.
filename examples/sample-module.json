@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "sample-analyzer",
+  "version": "0.1.0",
+  "description": "Example manifest for the GGENESIS Core prototype.",
+  "capabilities": [
+    "demo:hello"
+  ]
+}
